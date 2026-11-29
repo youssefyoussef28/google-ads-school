@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-11-29-merchant-center-sale-price-30-day-note",
+  "title": "Does your Black Friday sale outlive its badge? Google's new 30-day note on Merchant Center sale prices",
+  "date": "2026-11-29",
+  "track": "Search & Keywords",
+  "level": "Intermediate",
+  "summary": "Google added a note to its sale price annotation requirements saying a sale should not run longer than 30 days. Learn what the note does and doesn't say, how the base-price rules work, and how to structure holiday promotions so the strikethrough price keeps showing.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Shopping ads",
+   "Merchant Center",
+   "sale price",
+   "annotations",
+   "Black Friday",
+   "product feed"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google's Merchant Center help page now says a sale should not run longer than 30 days to count as a temporary price reduction. It says \"should,\" not \"must,\" and doesn't say what happens to longer sales.",
+   "Sale annotations (the strikethrough price and sale badge) also depend on unchanged rules: a 5%–90% discount, a valid base price history, and matching prices on the landing page.",
+   "A promotion running from early November to Christmas is well over 30 days, so check your feed now and plan shorter, separate sale windows."
+  ]
+ },
+ {
   "slug": "2026-11-28-purchase-signal-annotations-cart-data",
   "title": "1K+ sold last 30d\": how Google's purchase signal badges work, and the cart data you need to earn them",
   "date": "2026-11-28",
@@ -514,6 +538,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-11-29",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-11-29-merchant-center-sale-price-30-day-note",
+    "title": "Does your Black Friday sale outlive its badge? Google's new 30-day note on Merchant Center sale prices",
+    "track": "Search & Keywords"
+   }
+  ]
+ },
  {
   "date": "2026-11-28",
   "items": [
