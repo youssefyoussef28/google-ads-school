@@ -1,5 +1,28 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-11-30-limit-audience-reach-optimized-targeting",
+  "title": "Limit audience reach\": the new control that replaces the optimized targeting switch, and when tightening it backfires",
+  "date": "2026-11-30",
+  "track": "Audiences & AI",
+  "level": "Intermediate",
+  "summary": "Google Ads is reportedly showing a \"Limit audience reach\" setting with three levels instead of a simple optimized targeting on/off switch. Learn what each level does, why tighter control costs reach, how to test it against a clean control, and what Google has and hasn't confirmed.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "optimized targeting",
+   "audience segments",
+   "Demand Gen",
+   "limit audience reach",
+   "audiences"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "Google Ads accounts are reportedly showing a \"Limit audience reach\" setting with three levels: do not limit reach (recommended), age and gender only, and all segments. It reportedly replaces the old optimized targeting on/off switch.",
+   "Tighter is not automatically better. Google warns that restricting reach can hurt performance and can leave a campaign with too few people to show ads to. The strictest level is meant mainly for retargeting with your own data.",
+   "Before you restrict anything, run it as a split test with a clean control and judge it on cost per conversion and conversion volume, not on how \"on target\" the audience feels."
+  ]
+ },
+ {
   "slug": "2026-11-29-merchant-center-sale-price-30-day-note",
   "title": "Does your Black Friday sale outlive its badge? Google's new 30-day note on Merchant Center sale prices",
   "date": "2026-11-29",
@@ -538,6 +561,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-11-30",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-11-30-limit-audience-reach-optimized-targeting",
+    "title": "Limit audience reach\": the new control that replaces the optimized targeting switch, and when tightening it backfires",
+    "track": "Audiences & AI"
+   }
+  ]
+ },
  {
   "date": "2026-11-29",
   "items": [
