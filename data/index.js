@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-01-pmax-image-extraction-default-december-4",
+  "title": "PMax image extraction turns on by default for new campaigns on December 4: what it does and how to keep control",
+  "date": "2026-12-01",
+  "track": "Performance Max",
+  "level": "Intermediate",
+  "summary": "Google says new Performance Max campaigns will have image extraction on by default from December 4, 2026, even if your account-level Dynamic images setting is off. Learn what it does, where the opt-out lives (mostly the API), and a pre-launch checklist.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Performance Max",
+   "image extraction",
+   "asset automation",
+   "Dynamic images",
+   "brand control",
+   "Google Ads API"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "From December 4, 2026, new Performance Max campaigns get image extraction switched on by default, even if your account-level Dynamic images setting is off.",
+   "Google's AI scans your landing pages for high-resolution images and uses them as ad creative across Search, YouTube, Display, Discover, Gmail and Maps. Existing campaigns keep their current settings.",
+   "The documented opt-out is an API setting; Google's post describes no matching switch in the UI or Editor. So check every new PMax campaign's landing pages and image rights before launch."
+  ]
+ },
+ {
   "slug": "2026-11-30-limit-audience-reach-optimized-targeting",
   "title": "Limit audience reach\": the new control that replaces the optimized targeting switch, and when tightening it backfires",
   "date": "2026-11-30",
@@ -561,6 +585,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-01",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-01-pmax-image-extraction-default-december-4",
+    "title": "PMax image extraction turns on by default for new campaigns on December 4: what it does and how to keep control",
+    "track": "Performance Max"
+   }
+  ]
+ },
  {
   "date": "2026-11-30",
   "items": [
