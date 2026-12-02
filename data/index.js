@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-02-featured-actions-banner-search-app",
+  "title": "Google's \"Featured actions\" banner adds Call and WhatsApp buttons to your landing page: who gets it, and how to opt out",
+  "date": "2026-12-02",
+  "track": "Measurement & Tracking",
+  "level": "Intermediate",
+  "summary": "Google published help documentation for Featured actions, a communication bar shown on your landing page when people arrive from a Search ad in the Google Search app. Learn the three eligibility rules, why website call tracking switches it off, and how to decide whether to keep it on.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "featured actions",
+   "lead generation",
+   "call conversions",
+   "WhatsApp",
+   "landing pages",
+   "conversion tracking"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google now describes Featured actions: a banner at the top of your site with an action like Call, WhatsApp or Request demo, shown to visitors who arrive from a Search ad in the Google Search app.",
+   "It is on by default for campaigns that have a biddable communication conversion action and do not use website call tracking through the Google tag. You pay only for the original ad click.",
+   "Decide on purpose: check eligibility, look at the account setting, and judge it against your lead quality, because Google picks the action for each visitor."
+  ]
+ },
+ {
   "slug": "2026-12-01-pmax-image-extraction-default-december-4",
   "title": "PMax image extraction turns on by default for new campaigns on December 4: what it does and how to keep control",
   "date": "2026-12-01",
@@ -585,6 +609,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-02",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-02-featured-actions-banner-search-app",
+    "title": "Google's \"Featured actions\" banner adds Call and WhatsApp buttons to your landing page: who gets it, and how to opt out",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-01",
   "items": [
