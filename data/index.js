@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-03-pmax-asset-group-ab-test-save-and-test",
+  "title": "Test your Performance Max creative without guessing: how \"Save and test asset group changes\" works, and what it locks",
+  "date": "2026-12-03",
+  "track": "Creative & Ad Copy",
+  "level": "Intermediate",
+  "summary": "Google's help page for Performance Max asset A/B testing (Beta) now documents a route that starts a test straight from the asset group editor. Learn how control, treatment and common assets work, what freezes while a test runs, and how to size and read a creative test fairly.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Performance Max",
+   "A/B testing",
+   "experiments",
+   "asset groups",
+   "creative testing",
+   "beta"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Performance Max now has a \"Save and test asset group changes\" panel on the Edit assets page. Instead of overwriting your creative, you can save your edits as an A/B test with a control (current assets) and a treatment (new ones). It is a Beta, and rollout is reported as account by account.",
+   "Assets you don't assign to either side are common assets that serve to everyone, so the test measures only what you changed. While it runs, that asset group is locked and view-only, and Google recommends about 4 to 6 weeks.",
+   "A test only helps if you change one idea at a time and wait for enough conversions. Don't start one on an asset group you need to edit during a sale."
+  ]
+ },
+ {
   "slug": "2026-12-02-featured-actions-banner-search-app",
   "title": "Google's \"Featured actions\" banner adds Call and WhatsApp buttons to your landing page: who gets it, and how to opt out",
   "date": "2026-12-02",
@@ -609,6 +633,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-03",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-03-pmax-asset-group-ab-test-save-and-test",
+    "title": "Test your Performance Max creative without guessing: how \"Save and test asset group changes\" works, and what it locks",
+    "track": "Creative & Ad Copy"
+   }
+  ]
+ },
  {
   "date": "2026-12-02",
   "items": [
