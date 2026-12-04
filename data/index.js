@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-04-shopping-ads-italy-pause-eea-carousel",
+  "title": "Shopping ads vanish in Italy on December 16 and the EEA carousel changes: a contingency plan for European retailers",
+  "date": "2026-12-04",
+  "track": "News & Updates",
+  "level": "Intermediate",
+  "summary": "Google told advertisers it will temporarily remove Shopping ads in Italy from December 16 and is changing how CSSs compete for the Shopping carousel across the EEA. Learn what is confirmed, what is only reported, and how to protect revenue if your sales depend on Shopping.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Shopping ads",
+   "Italy",
+   "EEA",
+   "CSS",
+   "comparison shopping services",
+   "Merchant Center",
+   "contingency planning"
+  ],
+  "minutes": 5,
+  "tldr": [
+   "Google emailed advertisers on December 3 that it will temporarily remove Shopping ads in Italy from the morning of December 16. It gave no end date, and says an updated Shopping experience for the whole EEA is planned for January 2027.",
+   "Separately, trade press reports that from December 7 in the EEA, comparison shopping services (CSSs) compete for the whole carousel, not single slots. Google had not confirmed the details when the reports ran.",
+   "If Italy or the EEA matters to you, model a Shopping-free scenario now: budget, Search coverage, feed health and a plan to restart."
+  ]
+ },
+ {
   "slug": "2026-12-03-pmax-asset-group-ab-test-save-and-test",
   "title": "Test your Performance Max creative without guessing: how \"Save and test asset group changes\" works, and what it locks",
   "date": "2026-12-03",
@@ -633,6 +658,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-04",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-04-shopping-ads-italy-pause-eea-carousel",
+    "title": "Shopping ads vanish in Italy on December 16 and the EEA carousel changes: a contingency plan for European retailers",
+    "track": "News & Updates"
+   }
+  ]
+ },
  {
   "date": "2026-12-03",
   "items": [
