@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-05-promotion-mode-shopping-campaigns",
+  "title": "Promotion Mode now covers Shopping campaigns: how to run a 3-14 day sale with a temporary Target ROAS drop",
+  "date": "2026-12-05",
+  "track": "Bidding & Budgets",
+  "level": "Intermediate",
+  "summary": "Google's help page now lists standard Shopping campaigns as eligible for Promotion Mode (open beta), which temporarily lowers Target ROAS and can add budget for a short sale. Learn how it works, the rules that block it, and how to judge a promotion without fooling yourself.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Promotion Mode",
+   "Shopping ads",
+   "Target ROAS",
+   "Smart Bidding Exploration",
+   "sales",
+   "budget"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "Promotion Mode lets you schedule a 3 to 14 day sale in which Google temporarily lowers your Target ROAS, optionally adds extra daily budget, then reverts automatically.",
+   "It now lists standard Shopping alongside Search and Performance Max, but it needs campaign-level Target ROAS, no shared budgets, no past experiments, and a stable baseline first.",
+   "A lower target means a lower reported ROAS by design. Judge the promotion on profit and incremental revenue, not on whether ROAS matched your normal number."
+  ]
+ },
+ {
   "slug": "2026-12-04-shopping-ads-italy-pause-eea-carousel",
   "title": "Shopping ads vanish in Italy on December 16 and the EEA carousel changes: a contingency plan for European retailers",
   "date": "2026-12-04",
@@ -658,6 +682,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-05",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-05-promotion-mode-shopping-campaigns",
+    "title": "Promotion Mode now covers Shopping campaigns: how to run a 3-14 day sale with a temporary Target ROAS drop",
+    "track": "Bidding & Budgets"
+   }
+  ]
+ },
  {
   "date": "2026-12-04",
   "items": [
