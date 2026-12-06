@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-06-demand-gen-display-opt-out-ad-group-level",
+  "title": "Demand Gen's Display opt-out now lives only at the ad group: how to audit your channel controls this week",
+  "date": "2026-12-06",
+  "track": "Audiences & AI",
+  "level": "Intermediate",
+  "summary": "From the week of December 1, 2026, the Google Ads API no longer lets you switch Display off for a Demand Gen campaign at campaign level. Learn what changed, how channel controls and strategies work, and how to audit every ad group so your budget goes where you intend.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Demand Gen",
+   "Display Network",
+   "channel controls",
+   "Google Ads API",
+   "ad groups",
+   "placements"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "From the week of December 1, 2026, Demand Gen's Display setting is controlled only at the ad group level through channel controls. The campaign-level opt-out in the Google Ads API is removed and returns an error if you send it.",
+   "Google says serving does not change: existing campaigns that were opted out are backfilled so they keep behaving the same. But some ad groups are rewritten or paused in the process, so it is worth a look.",
+   "Spend ten minutes auditing the Channels panel of every Demand Gen ad group. The setting that decides whether you pay for Display inventory is now the one on each ad group."
+  ]
+ },
+ {
   "slug": "2026-12-05-promotion-mode-shopping-campaigns",
   "title": "Promotion Mode now covers Shopping campaigns: how to run a 3-14 day sale with a temporary Target ROAS drop",
   "date": "2026-12-05",
@@ -682,6 +706,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-06",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-06-demand-gen-display-opt-out-ad-group-level",
+    "title": "Demand Gen's Display opt-out now lives only at the ad group: how to audit your channel controls this week",
+    "track": "Audiences & AI"
+   }
+  ]
+ },
  {
   "date": "2026-12-05",
   "items": [
