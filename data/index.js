@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-07-exact-phrase-match-ai-overviews-ai-mode",
+  "title": "Exact and phrase match can now trigger ads in AI Overviews and AI Mode: what changed, and what still needs broad match",
+  "date": "2026-12-07",
+  "track": "Search & Keywords",
+  "level": "Intermediate",
+  "summary": "Google's help page now says exact and phrase match keywords are eligible for ads in AI Overviews and AI Mode when a query shows direct commercial intent, reversing its 2025 position. Learn the direct vs contextual split, what you still can't see or control, and how to decide if you need broad match or AI Max.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "exact match",
+   "phrase match",
+   "AI Overviews",
+   "AI Mode",
+   "broad match",
+   "AI Max",
+   "match types"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google's help page on ads in AI-powered experiences now says exact and phrase match keywords are eligible to show ads in AI Overviews and AI Mode when the user's query shows direct commercial intent. You do not need broad match, Performance Max or AI Max for that.",
+   "The limit is unchanged: exact and phrase can't enter on broader exploratory questions, where intent only appears in the AI's answer (\"contextual matching\"). That still needs broad match, AI Max, Shopping or PMax.",
+   "There is no opt-out and no separate report. Your levers are negatives, assets, landing pages and your keyword mix, so check your search terms report for longer, question-style queries."
+  ]
+ },
+ {
   "slug": "2026-12-06-demand-gen-display-opt-out-ad-group-level",
   "title": "Demand Gen's Display opt-out now lives only at the ad group: how to audit your channel controls this week",
   "date": "2026-12-06",
@@ -618,8 +643,8 @@ window.SCHOOL_INDEX = [
   "track": "News & Updates",
   "level": "Intermediate",
   "summary": "Google just switched on ads in AI Mode for 10 more countries, with the UK, Brazil and Mexico next. Learn the two ways an ad gets matched inside an AI answer, why exact and phrase match only get half the ticket, and how to prepare your account this week.",
-  "updated": null,
-  "updateNote": null,
+  "updated": "2026-12-07",
+  "updateNote": "Google's help page now also makes exact and phrase match eligible in AI Overviews (direct commercial queries only).",
   "tags": [
    "AI Mode",
    "AI Max",
@@ -706,6 +731,24 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-07",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-07-exact-phrase-match-ai-overviews-ai-mode",
+    "title": "Exact and phrase match can now trigger ads in AI Overviews and AI Mode: what changed, and what still needs broad match",
+    "track": "Search & Keywords"
+   },
+   {
+    "type": "updated",
+    "slug": "2026-11-03-ads-in-ai-mode-go-global",
+    "title": "Ads in AI Mode go global: how your campaigns get in (and what you can't control)",
+    "track": "News & Updates",
+    "note": "Google's help page now also makes exact and phrase match eligible in AI Overviews (direct commercial queries only)."
+   }
+  ]
+ },
  {
   "date": "2026-12-06",
   "items": [

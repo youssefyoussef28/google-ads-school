@@ -5,6 +5,8 @@ track: News & Updates
 level: Intermediate
 summary: Google just switched on ads in AI Mode for 10 more countries, with the UK, Brazil and Mexico next. Learn the two ways an ad gets matched inside an AI answer, why exact and phrase match only get half the ticket, and how to prepare your account this week.
 tags: AI Mode, AI Max, broad match, match types, Search
+updated: 2026-12-07
+update_note: Google's help page now also makes exact and phrase match eligible in AI Overviews (direct commercial queries only).
 ---
 
 ## In 30 seconds
@@ -41,6 +43,9 @@ This is the concept to remember. Google matches ads to AI Mode in **two differen
 |---|---|---|---|
 | **Direct query matching** | The user's question itself has clear commercial intent | "best heat pump installer in Calgary" | All match types, including **exact and phrase** |
 | **Contextual matching** | Commercial intent emerges from the **AI's answer**, not the question | User asks "why is my furnace making a banging noise?" and the answer explains it may need repair | Only **broad match, AI Max, Shopping and PMax** |
+
+> [!NOTE]
+> **Updated December 7, 2026:** Google's help page now says exact and phrase match are eligible in AI Overviews as well as AI Mode for direct commercial queries. See [the update](lesson.html?l=2026-12-07-exact-phrase-match-ai-overviews-ai-mode). Contextual matching still needs broad match, AI Max, Shopping or PMax.
 
 So **exact and phrase match keywords only get half the ticket.** They can enter when the question is obviously commercial, but they can't join the conversations where intent *develops*, which is exactly the type of query Google says is growing fastest.
 
