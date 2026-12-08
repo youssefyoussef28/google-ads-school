@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-08-ask-advisor-broken-conversion-tracking-audit",
+  "title": "Google says Ask Advisor will soon fix broken conversion tracking: run this tracking audit yourself first",
+  "date": "2026-12-08",
+  "track": "Measurement & Tracking",
+  "level": "Intermediate",
+  "summary": "Google has announced that Ask Advisor in Google Ads will soon detect and help fix broken conversion tracking. It isn't live yet, so learn what Google's existing Tag Diagnostics and status checks already cover, and how to audit your tracking in under an hour before any AI touches your tags.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Ask Advisor",
+   "conversion tracking",
+   "Tag Diagnostics",
+   "Google tag",
+   "Tag Assistant",
+   "Smart Bidding",
+   "audit"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "Google's Ads account has announced that Ask Advisor will \"soon\" detect and troubleshoot broken conversion tracking, reportedly by scanning your store, running a test checkout and fixing tags after you approve. It is announced, not rolled out.",
+   "You don't have to wait. Google already ships Tag Diagnostics and conversion status checks that flag missing tags, duplicate transaction IDs, consent problems and tags that stopped sending data.",
+   "Smart Bidding learns from your conversion data, so a silent tracking break quietly trains it on the wrong thing. Audit now, and treat any future AI fix as something to review, not trust blindly."
+  ]
+ },
+ {
   "slug": "2026-12-07-exact-phrase-match-ai-overviews-ai-mode",
   "title": "Exact and phrase match can now trigger ads in AI Overviews and AI Mode: what changed, and what still needs broad match",
   "date": "2026-12-07",
@@ -731,6 +756,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-08",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-08-ask-advisor-broken-conversion-tracking-audit",
+    "title": "Google says Ask Advisor will soon fix broken conversion tracking: run this tracking audit yourself first",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-07",
   "items": [
