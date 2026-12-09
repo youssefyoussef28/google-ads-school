@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-09-dismiss-recommendations-time-period-optimization-score",
+  "title": "Snooze Google Ads recommendations for 7 days to 6 months: a recommendations triage routine that ignores the score",
+  "date": "2026-12-09",
+  "track": "Fundamentals",
+  "level": "Beginner",
+  "summary": "Advertisers are reporting a new menu that lets you dismiss one recommendation, or all current and future ones, for a period you choose. Google hasn't announced it. Learn what optimization score really measures, and a 20-minute monthly triage routine that keeps useful suggestions and ignores the noise.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "recommendations",
+   "optimization score",
+   "dismiss recommendations",
+   "account management",
+   "auto-apply",
+   "Smart Bidding"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Practitioners reported on December 7 a new dismiss menu: choose \"This recommendation\" or \"All current and future recommendations for this account,\" and a duration of 7 days, 30 days, 60 days, 6 months or a custom date. Google has not announced it, and its help page still says 30 or 60 days.",
+   "Optimization score is not Quality Score and is not a performance result. It estimates how many available recommendations you have applied, so a low score is not a sign of a bad account.",
+   "Don't chase 100%. Run a short monthly triage: apply what matches your goals, test bid and budget suggestions, and snooze the rest on purpose."
+  ]
+ },
+ {
   "slug": "2026-12-08-ask-advisor-broken-conversion-tracking-audit",
   "title": "Google says Ask Advisor will soon fix broken conversion tracking: run this tracking audit yourself first",
   "date": "2026-12-08",
@@ -756,6 +780,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-09",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-09-dismiss-recommendations-time-period-optimization-score",
+    "title": "Snooze Google Ads recommendations for 7 days to 6 months: a recommendations triage routine that ignores the score",
+    "track": "Fundamentals"
+   }
+  ]
+ },
  {
   "date": "2026-12-08",
   "items": [
