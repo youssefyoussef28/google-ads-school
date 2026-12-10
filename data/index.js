@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-10-merchant-center-unified-pricing-view",
+  "title": "Merchant Center's new Unified Pricing View: how to read \"clicks affected by price\" without mistaking it for sales",
+  "date": "2026-12-10",
+  "track": "Measurement & Tracking",
+  "level": "Intermediate",
+  "summary": "On December 7, Google added a \"How prices affect clicks to your online store\" scorecard to Merchant Center's Pricing page, and moved sale price clicks out of the Promotions report. Learn what the five metrics count, what they don't, and how to use them in a holiday pricing review.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Merchant Center",
+   "pricing",
+   "sale price",
+   "promotions",
+   "automated discounts",
+   "Shopping ads",
+   "analytics"
+  ],
+  "minutes": 5,
+  "tldr": [
+   "Google's Merchant Center announcement of December 7, 2026 introduces a Unified Pricing View: one scorecard at the top of Analytics > Pricing showing clicks linked to sale prices, promotions, price changes and automated discounts.",
+   "Clicks from sale price and price drop badges moved out of the Promotions report, so your Promotions totals may fall without anything having gone wrong. The scorecard counts clicks to product pages, not sales, revenue or margin.",
+   "Use it to spot where pricing is earning traffic, then confirm with conversion and margin data before changing prices."
+  ]
+ },
+ {
   "slug": "2026-12-09-dismiss-recommendations-time-period-optimization-score",
   "title": "Snooze Google Ads recommendations for 7 days to 6 months: a recommendations triage routine that ignores the score",
   "date": "2026-12-09",
@@ -780,6 +805,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-10",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-10-merchant-center-unified-pricing-view",
+    "title": "Merchant Center's new Unified Pricing View: how to read \"clicks affected by price\" without mistaking it for sales",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-09",
   "items": [
