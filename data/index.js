@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-11-demand-gen-channel-performance-report",
+  "title": "Demand Gen's December drop: how to read channel reporting without chasing the cheapest channel",
+  "date": "2026-12-11",
+  "track": "Audiences & AI",
+  "level": "Intermediate",
+  "summary": "Google's December 2026 Demand Gen drop highlights a channel performance report, Gemini image and video enhancements, and view-through conversion optimization. Learn how Demand Gen channel reporting works today, why Google warns against judging channels one by one, and how to run a fair channel review.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Demand Gen",
+   "channel performance report",
+   "channel reporting",
+   "YouTube Shorts",
+   "Display Network",
+   "view-through conversions",
+   "Gemini"
+  ],
+  "minutes": 5,
+  "tldr": [
+   "On December 10, 2026, Google's Demand Gen drop named a channel performance report, Gemini image and video enhancements, and view-through conversion optimization. The post gives no rollout dates or requirements.",
+   "Channel-level reporting already exists in Demand Gen through network and ad format segments. Google's own advice is to judge overall campaign efficiency, not each channel's cost.",
+   "Run a monthly channel review: segment, compare, then change one thing at a time. The cheapest channel is not automatically the best one."
+  ]
+ },
+ {
   "slug": "2026-12-10-merchant-center-unified-pricing-view",
   "title": "Merchant Center's new Unified Pricing View: how to read \"clicks affected by price\" without mistaking it for sales",
   "date": "2026-12-10",
@@ -805,6 +830,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-11",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-11-demand-gen-channel-performance-report",
+    "title": "Demand Gen's December drop: how to read channel reporting without chasing the cheapest channel",
+    "track": "Audiences & AI"
+   }
+  ]
+ },
  {
   "date": "2026-12-10",
   "items": [
