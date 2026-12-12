@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-12-ai-max-search-insights-feature-breakdown",
+  "title": "Which AI Max feature is actually earning its keep? How to read the new feature breakdown in Search Insights",
+  "date": "2026-12-12",
+  "track": "Search & Keywords",
+  "level": "Intermediate",
+  "summary": "Search Insights now lets you expand the \"Google AI\" row into feature buckets, so you can see how AI Max's search term matching, text customization and final URL expansion perform alone and in combination. Learn how to read it, why it isn't an incrementality test, and how to decide which switch to keep.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "AI Max",
+   "Search Insights",
+   "text customization",
+   "final URL expansion",
+   "search term matching",
+   "reporting",
+   "experiments"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Search Insights splits results into All and Google AI, and the Google AI row expands into buckets showing which AI Max features touched each impression, alone or combined.",
+   "Any impression where even one element (a headline, an expanded URL) was AI-generated counts as Google AI, so the buckets show what happened, not what was caused.",
+   "Use the breakdown to form a hypothesis, then confirm with an AI Max experiment before you switch a feature off."
+  ]
+ },
+ {
   "slug": "2026-12-11-demand-gen-channel-performance-report",
   "title": "Demand Gen's December drop: how to read channel reporting without chasing the cheapest channel",
   "date": "2026-12-11",
@@ -830,6 +855,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-12",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-12-ai-max-search-insights-feature-breakdown",
+    "title": "Which AI Max feature is actually earning its keep? How to read the new feature breakdown in Search Insights",
+    "track": "Search & Keywords"
+   }
+  ]
+ },
  {
   "date": "2026-12-11",
   "items": [
