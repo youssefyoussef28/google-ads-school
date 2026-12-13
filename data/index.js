@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-13-ai-brief-guardrails-for-ai-max-and-pmax",
+  "title": "Steer AI Max and Performance Max in plain English: how to write an AI Brief that sets guardrails without choking reach",
+  "date": "2026-12-13",
+  "track": "Audiences & AI",
+  "level": "Intermediate",
+  "summary": "Google's help pages now explain AI Brief, a campaign-level panel where you describe your business and rules in plain language and Google turns them into matching and messaging guidelines. Learn what it controls, what it cannot do, and how to write a brief you can test.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "AI Brief",
+   "AI Max",
+   "Performance Max",
+   "guidelines",
+   "brand safety",
+   "text customization",
+   "search term matching"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "AI Brief is a campaign-level, beta panel where a plain-language prompt becomes editable matching guidelines (which searches to pursue or avoid), messaging guidelines and term exclusions (\"words to avoid\").",
+   "It only governs what Google's AI generates or matches: text customization assets and search term matching queries. It is not for bidding, budgets or performance promises.",
+   "Write it like a hypothesis: short, specific rules, check the preview, then watch reporting and the Search Insights feature breakdown before tightening further."
+  ]
+ },
+ {
   "slug": "2026-12-12-ai-max-search-insights-feature-breakdown",
   "title": "Which AI Max feature is actually earning its keep? How to read the new feature breakdown in Search Insights",
   "date": "2026-12-12",
@@ -855,6 +880,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-13",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-13-ai-brief-guardrails-for-ai-max-and-pmax",
+    "title": "Steer AI Max and Performance Max in plain English: how to write an AI Brief that sets guardrails without choking reach",
+    "track": "Audiences & AI"
+   }
+  ]
+ },
  {
   "date": "2026-12-12",
   "items": [
