@@ -1,5 +1,32 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-14-checkout-in-youtube-ads-ucp-readiness",
+  "title": "Buy buttons arrive in YouTube ads: a readiness checklist for UCP checkout in Demand Gen and Performance Max",
+  "date": "2026-12-14",
+  "track": "News & Updates",
+  "level": "Intermediate",
+  "summary": "Google says checkout inside YouTube ads is now generally available in the US for Demand Gen and Performance Max. Learn what is confirmed, what Google has not explained yet (especially reporting), and how to prepare your feed, tracking and test design before you switch it on.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "YouTube ads",
+   "checkout",
+   "UCP",
+   "Universal Commerce Protocol",
+   "Google Pay",
+   "Demand Gen",
+   "Performance Max",
+   "Merchant Center",
+   "conversion tracking"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "On December 10, 2026 Google said checkout inside YouTube ads is generally available in the US, on phones and connected TVs, through Demand Gen and Performance Max.",
+   "The product comes from your Merchant Center feed, so stale prices or stock now show up at the exact moment someone tries to pay.",
+   "Google's announcement doesn't explain reporting, so treat measurement as your job: check your conversion setup before spending more, and judge results on total sales, not just the ad platform number."
+  ]
+ },
+ {
   "slug": "2026-12-13-ai-brief-guardrails-for-ai-max-and-pmax",
   "title": "Steer AI Max and Performance Max in plain English: how to write an AI Brief that sets guardrails without choking reach",
   "date": "2026-12-13",
@@ -880,6 +907,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-14",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-14-checkout-in-youtube-ads-ucp-readiness",
+    "title": "Buy buttons arrive in YouTube ads: a readiness checklist for UCP checkout in Demand Gen and Performance Max",
+    "track": "News & Updates"
+   }
+  ]
+ },
  {
   "date": "2026-12-13",
   "items": [
