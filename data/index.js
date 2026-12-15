@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-15-reading-lift-results-api-v26-3-lift-outcome",
+  "title": "How to read a Conversion Lift result: certainty ranges, \"directional\" results and the new lift outcome metrics in API v26.3",
+  "date": "2026-12-15",
+  "track": "Measurement & Tracking",
+  "level": "Advanced",
+  "summary": "Google Ads API v26.3 (December 9) adds lift outcome metrics that label a study's statistical result. Learn how Google's help page defines certainty, why 50-90% results are only \"directional\", and how to turn a lift report into a budget decision.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Conversion Lift",
+   "incrementality",
+   "Google Ads API",
+   "iROAS",
+   "iCPA",
+   "lift measurement",
+   "reporting"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google Ads API v26.3 (released December 9, 2026) adds three lift outcome metrics, so a study's statistical result (for example \"no significant lift\" or \"not enough data\") can be pulled by query. Lift reporting resources are limited availability, restricted to allowlisted accounts.",
+   "Google's help page says results at 90% certainty or higher are the most reliable, and results at 50-90% are only directional.",
+   "A lift result is a range, not a verdict. Decide your action rule before the study ends, and re-test regularly."
+  ]
+ },
+ {
   "slug": "2026-12-14-checkout-in-youtube-ads-ucp-readiness",
   "title": "Buy buttons arrive in YouTube ads: a readiness checklist for UCP checkout in Demand Gen and Performance Max",
   "date": "2026-12-14",
@@ -907,6 +932,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-15",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-15-reading-lift-results-api-v26-3-lift-outcome",
+    "title": "How to read a Conversion Lift result: certainty ranges, \"directional\" results and the new lift outcome metrics in API v26.3",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-14",
   "items": [
