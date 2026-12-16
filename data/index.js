@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-16-ai-max-final-url-suffix-tracking-audit",
+  "title": "AI Max gets campaign filters and a Final URL suffix warning: fix your tracking template before expanded URLs break it",
+  "date": "2026-12-16",
+  "track": "Search & Keywords",
+  "level": "Intermediate",
+  "summary": "Google rolled out four small AI Max updates this week, including a banner that nudges you from tracking templates to the Final URL suffix. Learn why that matters when Final URL expansion sends traffic to pages you never listed, and how to audit it in under an hour.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "AI Max",
+   "Final URL expansion",
+   "Final URL suffix",
+   "tracking template",
+   "text guidelines",
+   "campaign filters",
+   "search terms report"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google Ads Liaison Ginny Marvin announced four AI Max updates rolling out this week: campaign filters, a Final URL suffix banner, direct links to landing pages in reports, and faster text guidelines.",
+   "With Final URL expansion, AI Max picks landing pages you did not choose, so a tracking template that is not built for that can cause 404 errors or lost parameters.",
+   "Today: filter to your AI Max campaigns, test a dynamic URL against your tracking template, and move parameters to the Final URL suffix where you can."
+  ]
+ },
+ {
   "slug": "2026-12-15-reading-lift-results-api-v26-3-lift-outcome",
   "title": "How to read a Conversion Lift result: certainty ranges, \"directional\" results and the new lift outcome metrics in API v26.3",
   "date": "2026-12-15",
@@ -932,6 +957,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-16",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-16-ai-max-final-url-suffix-tracking-audit",
+    "title": "AI Max gets campaign filters and a Final URL suffix warning: fix your tracking template before expanded URLs break it",
+    "track": "Search & Keywords"
+   }
+  ]
+ },
  {
   "date": "2026-12-15",
   "items": [
