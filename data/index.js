@@ -1,5 +1,31 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-17-creative-drop-3-multi-format-asset-studio",
+  "title": "One image, one video, one creator, many formats: how to use Google's Creative Drop #3 without flooding your ads with sameness",
+  "date": "2026-12-17",
+  "track": "Creative & Ad Copy",
+  "level": "Intermediate",
+  "summary": "Google's third Creative Drop (December 2026) shows how to turn one image, one video or one creator brief into ads for every placement, using Asset Studio, trimming and video enhancements. Learn what each tool does, what is on by default, and how to test creative variety instead of just producing more of it.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Asset Studio",
+   "video enhancements",
+   "YouTube Shorts",
+   "creative testing",
+   "Demand Gen",
+   "Creator Partnerships",
+   "Ad Strength",
+   "AI-generated creative"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "Google's December Creative Drop #3 says to start from one asset (an image, a video or a creator) and let Asset Studio and video enhancements adapt it to vertical, square and horizontal placements.",
+   "Video enhancements are on by default in campaign settings, so your existing videos may already be getting reformatted and shortened. Check what you have actually agreed to.",
+   "More formats is not the same as better ads. Treat generated variants as a test cell, judge them on results, and review every asset by eye before it serves."
+  ]
+ },
+ {
   "slug": "2026-12-16-ai-max-final-url-suffix-tracking-audit",
   "title": "AI Max gets campaign filters and a Final URL suffix warning: fix your tracking template before expanded URLs break it",
   "date": "2026-12-16",
@@ -957,6 +983,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-17",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-17-creative-drop-3-multi-format-asset-studio",
+    "title": "One image, one video, one creator, many formats: how to use Google's Creative Drop #3 without flooding your ads with sameness",
+    "track": "Creative & Ad Copy"
+   }
+  ]
+ },
  {
   "date": "2026-12-16",
   "items": [
