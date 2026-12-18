@@ -1,5 +1,31 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-18-merchant-center-up-to-promotion-titles",
+  "title": "Up to 50% off\" is no longer a safe promotion title: how to audit your Merchant Center promotions before the next sale",
+  "date": "2026-12-18",
+  "track": "News & Updates",
+  "level": "Beginner",
+  "summary": "Google's Merchant Center help now says ceiling-only titles like \"Up to 50% off\" generally aren't allowed for standard promotions, and spells out rules for first-order, free-shipping and cashback offers. Learn what the rules say, what is only reported, and how to fix your promotions before they are disapproved.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Merchant Center",
+   "promotions",
+   "Shopping ads",
+   "promotion titles",
+   "free shipping",
+   "cashback",
+   "first order",
+   "holiday sales"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google's Merchant Center help says titles that only state a ceiling (\"Up to 50% off\") generally aren't allowed for standard promotions. State the floor instead (\"10%-50% off\" or \"10%+ off\").",
+   "The same help pages set rules for first-order offers (Shopping ads only), free shipping (needs a code unless paired with a discount) and percentage cashback (needs a minimum purchase).",
+   "Before your next sale, audit every active and scheduled promotion and rewrite titles. It takes under an hour and avoids a disapproved offer in your peak week."
+  ]
+ },
+ {
   "slug": "2026-12-17-creative-drop-3-multi-format-asset-studio",
   "title": "One image, one video, one creator, many formats: how to use Google's Creative Drop #3 without flooding your ads with sameness",
   "date": "2026-12-17",
@@ -983,6 +1009,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-18",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-18-merchant-center-up-to-promotion-titles",
+    "title": "Up to 50% off\" is no longer a safe promotion title: how to audit your Merchant Center promotions before the next sale",
+    "track": "News & Updates"
+   }
+  ]
+ },
  {
   "date": "2026-12-17",
   "items": [
