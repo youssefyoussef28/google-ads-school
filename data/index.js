@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-19-google-forwarding-number-bug-call-reporting-audit",
+  "title": "Google fixed its forwarding-number bug, but the missing calls are gone: how to audit call reporting and protect Smart Bidding",
+  "date": "2026-12-19",
+  "track": "Measurement & Tracking",
+  "level": "Intermediate",
+  "summary": "Search Engine Roundtable reports that Google fixed a months-long bug that hid some calls from Google Ads call reporting, and the lost data can't be recovered. Learn how Google forwarding numbers work, what to check in your account, and how to keep bidding honest when call data has a hole in it.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "call reporting",
+   "Google forwarding number",
+   "call conversions",
+   "Google Business Profile",
+   "location assets",
+   "Smart Bidding",
+   "measurement"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "A bug stopped Google forwarding numbers (GFNs) being used for some calls from Google Business Profile-based ads. Those calls were missing from call reporting, and their conversions weren't reported. Search Engine Roundtable says it is now fixed globally, but the historical data can't be recovered.",
+   "A gap in call data can quietly mislead you and Smart Bidding: call-heavy campaigns look worse than they were, and the algorithm learned from incomplete conversions.",
+   "Spend an hour checking your call conversion trend from mid-2026, annotating the gap, and making sure your bidding has non-call signals to lean on. Don't trust the dip, and don't trust the recovery blindly either."
+  ]
+ },
+ {
   "slug": "2026-12-18-merchant-center-up-to-promotion-titles",
   "title": "Up to 50% off\" is no longer a safe promotion title: how to audit your Merchant Center promotions before the next sale",
   "date": "2026-12-18",
@@ -1009,6 +1034,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-19",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-19-google-forwarding-number-bug-call-reporting-audit",
+    "title": "Google fixed its forwarding-number bug, but the missing calls are gone: how to audit call reporting and protect Smart Bidding",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-18",
   "items": [
