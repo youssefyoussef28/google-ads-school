@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-20-lead-quality-sms-passcodes-custom-questions-crm",
+  "title": "Fewer junk leads: how to use SMS passcodes, qualifying questions and CRM data without starving your lead volume",
+  "date": "2026-12-20",
+  "track": "Bidding & Budgets",
+  "level": "Intermediate",
+  "summary": "Google's final Ads Decoded episode of 2026 focused on balancing lead volume and lead quality. Learn what SMS phone verification, qualifying questions and CRM feedback each do, what Google has not quantified, and how to test them safely.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "lead generation",
+   "lead quality",
+   "lead form assets",
+   "SMS verification",
+   "offline conversions",
+   "CRM",
+   "Smart Bidding"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "On December 16, 2026, Google published the last Ads Decoded episode of the year on lead quality, naming SMS passcodes, custom questions and lower-funnel bidding fed by CRM and offline data as its tools for qualifying leads.",
+   "Google's post gives no figures, dates or markets. PPC Land reports the setup details from Google's help pages, including that verification may change lead volume and cost per lead.",
+   "Treat quality as a trade you measure: add one filter at a time, compare cost per qualified lead (not cost per lead), and feed real outcomes back so Smart Bidding stops rewarding junk."
+  ]
+ },
+ {
   "slug": "2026-12-19-google-forwarding-number-bug-call-reporting-audit",
   "title": "Google fixed its forwarding-number bug, but the missing calls are gone: how to audit call reporting and protect Smart Bidding",
   "date": "2026-12-19",
@@ -1034,6 +1059,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-20",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-20-lead-quality-sms-passcodes-custom-questions-crm",
+    "title": "Fewer junk leads: how to use SMS passcodes, qualifying questions and CRM data without starving your lead volume",
+    "track": "Bidding & Budgets"
+   }
+  ]
+ },
  {
   "date": "2026-12-19",
   "items": [
