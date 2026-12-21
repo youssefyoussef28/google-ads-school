@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-21-meridian-v2-3-changepoints-multi-model-budget",
+  "title": "Meridian v2.3.0 lets your marketing mix model admit that things changed: when to use changepoints and multi-model budgets",
+  "date": "2026-12-21",
+  "track": "Measurement & Tracking",
+  "level": "Advanced",
+  "summary": "Google's open-source Meridian MMM (v2.3.0, December 15) adds changepoints, which let a channel's return differ before and after a known event, and a budget optimizer that spans several fitted models. Learn what MMM is for, when a changepoint is justified, and the limits Google documents.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Meridian",
+   "marketing mix modeling",
+   "MMM",
+   "changepoints",
+   "budget optimization",
+   "incrementality",
+   "measurement"
+  ],
+  "minutes": 7,
+  "tldr": [
+   "Meridian v2.3.0 (released December 15, 2026) adds changepoints, so a channel can have a different estimated return before and after a known event, and a multi-model budget optimizer that plans one budget across models (for example one per country).",
+   "Google's own advice is to use changepoints sparingly, only for known, substantial events. A changepoint you add because the chart looks better is a way to fit noise.",
+   "Today's two headline features can't be combined: the multi-model optimizer does not support models that use changepoints."
+  ]
+ },
+ {
   "slug": "2026-12-20-lead-quality-sms-passcodes-custom-questions-crm",
   "title": "Fewer junk leads: how to use SMS passcodes, qualifying questions and CRM data without starving your lead volume",
   "date": "2026-12-20",
@@ -1059,6 +1084,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-21",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-21-meridian-v2-3-changepoints-multi-model-budget",
+    "title": "Meridian v2.3.0 lets your marketing mix model admit that things changed: when to use changepoints and multi-model budgets",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-20",
   "items": [
