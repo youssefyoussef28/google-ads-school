@@ -1,5 +1,29 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-22-smart-bidding-exploration-shopping-portfolios-jan-18",
+  "title": "Smart Bidding Exploration reaches Shopping portfolios on January 18: how to check your ROAS targets before they quietly drop",
+  "date": "2026-12-22",
+  "track": "Bidding & Budgets",
+  "level": "Intermediate",
+  "summary": "Google has reportedly told advertisers that from January 18, 2027, Shopping campaigns inside a portfolio with Smart Bidding Exploration switched on will inherit its lower effective target ROAS. Learn how the tolerance maths works, what the help pages still contradict, and how to decide whether to opt out.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "Smart Bidding Exploration",
+   "target ROAS",
+   "portfolio bid strategies",
+   "Shopping campaigns",
+   "ROAS tolerance",
+   "bidding"
+  ],
+  "minutes": 5,
+  "tldr": [
+   "Per PPC Land, an email from Google says that from January 18, 2027, Shopping campaigns in a portfolio that already has Smart Bidding Exploration on will take on the portfolio's ROAS tolerance. Until now the setting applied only to Search.",
+   "Exploration lowers your effective target ROAS by the tolerance you chose (5% to 30%). A 200% target with 10% tolerance becomes 180%, so Shopping may spend more for less return per click.",
+   "Google's help pages still say the opposite, so check your account settings now. You can move Shopping campaigns to their own bid strategy, or turn Exploration off for the whole portfolio."
+  ]
+ },
+ {
   "slug": "2026-12-21-meridian-v2-3-changepoints-multi-model-budget",
   "title": "Meridian v2.3.0 lets your marketing mix model admit that things changed: when to use changepoints and multi-model budgets",
   "date": "2026-12-21",
@@ -1084,6 +1108,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-22",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-22-smart-bidding-exploration-shopping-portfolios-jan-18",
+    "title": "Smart Bidding Exploration reaches Shopping portfolios on January 18: how to check your ROAS targets before they quietly drop",
+    "track": "Bidding & Budgets"
+   }
+  ]
+ },
  {
   "date": "2026-12-21",
   "items": [
