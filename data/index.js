@@ -1,5 +1,31 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-23-new-branded-searches-53-day-rule-youtube-demand-gen",
+  "title": "New branded searches\" and the 53-day rule: how to read YouTube and Demand Gen brand impact without over-crediting your ads",
+  "date": "2026-12-23",
+  "track": "Measurement & Tracking",
+  "level": "Intermediate",
+  "summary": "Google's help page now describes a \"New branded searches\" column that counts a brand search as new if the person hasn't searched for you in 53 days. Learn what it counts, why \"new\" doesn't mean a new customer, and how to use it next to Search Lift, not instead of it.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "branded searches",
+   "new branded searches",
+   "attributed branded searches",
+   "YouTube ads",
+   "Demand Gen",
+   "view-through",
+   "incrementality",
+   "Search Lift"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google's help page says New branded searches counts a search as new only if the user hasn't searched for your business in the last 53 days. It is allowlisted, reporting-only and limited to YouTube and Demand Gen campaigns.",
+   "\"New\" means no recent search, not a new customer. A loyal customer who returns after a long gap would count as new, and credit goes by last-click, view-through logic with no ad click needed.",
+   "Use it as a leading indicator, then confirm with an incrementality test such as Search Lift before you move budget on the strength of it."
+  ]
+ },
+ {
   "slug": "2026-12-22-smart-bidding-exploration-shopping-portfolios-jan-18",
   "title": "Smart Bidding Exploration reaches Shopping portfolios on January 18: how to check your ROAS targets before they quietly drop",
   "date": "2026-12-22",
@@ -1108,6 +1134,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-23",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-23-new-branded-searches-53-day-rule-youtube-demand-gen",
+    "title": "New branded searches\" and the 53-day rule: how to read YouTube and Demand Gen brand impact without over-crediting your ads",
+    "track": "Measurement & Tracking"
+   }
+  ]
+ },
  {
   "date": "2026-12-22",
   "items": [
