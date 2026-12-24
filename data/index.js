@@ -1,5 +1,31 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-24-ai-campaign-translation-32-languages-localization-checklist",
+  "title": "Google's AI campaign translation tool now covers 32 languages: how to launch a translated Search campaign without copying the wrong bids",
+  "date": "2026-12-24",
+  "track": "News & Updates",
+  "level": "Intermediate",
+  "summary": "Google's beta AI campaign translation tool for Search grew from 10 to 32 target languages on December 23. Learn what it copies, what it leaves untouched (budgets, bids, keyword intent), and how to run a safe first test in a new market.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "AI campaign translation",
+   "localization",
+   "international PPC",
+   "Search campaigns",
+   "keywords",
+   "budgets",
+   "landing pages",
+   "beta"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Google's AI campaign translation tool (beta, English (US) Search campaigns only) now supports 32 target languages, up from 10, according to Search Engine Roundtable on December 23.",
+   "It builds a new, paused copy of your campaign. Budgets and bids are copied as-is with no currency conversion, and a translated keyword is not the same as a keyword locals actually search.",
+   "Treat it as a first draft: test one campaign, have a native speaker review keywords, fix budgets and bids, and decide the landing page plan before you enable anything."
+  ]
+ },
+ {
   "slug": "2026-12-23-new-branded-searches-53-day-rule-youtube-demand-gen",
   "title": "New branded searches\" and the 53-day rule: how to read YouTube and Demand Gen brand impact without over-crediting your ads",
   "date": "2026-12-23",
@@ -1134,6 +1160,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-24",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-24-ai-campaign-translation-32-languages-localization-checklist",
+    "title": "Google's AI campaign translation tool now covers 32 languages: how to launch a translated Search campaign without copying the wrong bids",
+    "track": "News & Updates"
+   }
+  ]
+ },
  {
   "date": "2026-12-23",
   "items": [
