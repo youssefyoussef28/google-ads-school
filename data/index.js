@@ -1,5 +1,30 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-25-dynamic-callouts-as-rsa-headlines-audit",
+  "title": "Your callout may now be your headline: how to audit dynamic callouts before Google promotes them to the top of your ad",
+  "date": "2026-12-25",
+  "track": "Creative & Ad Copy",
+  "level": "Intermediate",
+  "summary": "Google's help pages now say a callout, site name or domain URL can serve as a responsive search ad headline. Learn what is confirmed, what Google hasn't measured, and how to audit your auto-generated callouts and pinning in under an hour.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "dynamic callouts",
+   "responsive search ads",
+   "headlines",
+   "pinning",
+   "automated assets",
+   "Google AI",
+   "ad copy"
+  ],
+  "minutes": 5,
+  "tldr": [
+   "Google's responsive search ad documentation now says one expanded asset (a callout, site name or domain URL) can serve as a headline, per Search Engine Roundtable (December 16, 2026). Google doesn't guarantee it will happen.",
+   "Dynamic callouts are written by Google AI from your landing page and you can't edit them. A stale or awkward one could now be the first line a searcher reads.",
+   "Today: filter your callouts to \"Added by: Google AI\", pause the ones you wouldn't sign off as a headline, and decide whether your pinning is deliberate."
+  ]
+ },
+ {
   "slug": "2026-12-24-ai-campaign-translation-32-languages-localization-checklist",
   "title": "Google's AI campaign translation tool now covers 32 languages: how to launch a translated Search campaign without copying the wrong bids",
   "date": "2026-12-24",
@@ -1160,6 +1185,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-25",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-25-dynamic-callouts-as-rsa-headlines-audit",
+    "title": "Your callout may now be your headline: how to audit dynamic callouts before Google promotes them to the top of your ad",
+    "track": "Creative & Ad Copy"
+   }
+  ]
+ },
  {
   "date": "2026-12-24",
   "items": [
