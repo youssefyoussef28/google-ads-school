@@ -1,5 +1,31 @@
 window.SCHOOL_INDEX = [
  {
+  "slug": "2026-12-26-featured-actions-default-on-banner-opt-out-audit",
+  "title": "Google may be adding a Call or WhatsApp banner on top of your landing page: how to audit \"featured actions\" before it skews your leads",
+  "date": "2026-12-26",
+  "track": "News & Updates",
+  "level": "Intermediate",
+  "summary": "Google's new \"featured actions\" beta shows a Google-hosted Call, WhatsApp or Request demo banner on your landing page when people arrive from a Search ad in the Google Search app. It is on by default for eligible campaigns. Learn what is confirmed, what Google hasn't explained, and how to decide whether to keep it or opt out.",
+  "updated": null,
+  "updateNote": null,
+  "tags": [
+   "featured actions",
+   "lead generation",
+   "call conversions",
+   "WhatsApp",
+   "lead forms",
+   "Google Search app",
+   "default-on features",
+   "conversion tracking"
+  ],
+  "minutes": 6,
+  "tldr": [
+   "Featured actions (beta) puts a Google-hosted banner (Call, WhatsApp or Request demo) at the top of your landing page, but only for people who tap a Search ad inside the Google Search app. It is on by default for eligible campaigns.",
+   "Google says it brings automatic conversion tracking with no extra tag code, but its help page doesn't say which conversion action records banner leads or whether they can be separated in reports.",
+   "Decide deliberately: check eligibility in Admin > Account settings, preview the banner, tag it in your CRM, and opt out per action if you can't measure it."
+  ]
+ },
+ {
   "slug": "2026-12-25-dynamic-callouts-as-rsa-headlines-audit",
   "title": "Your callout may now be your headline: how to audit dynamic callouts before Google promotes them to the top of your ad",
   "date": "2026-12-25",
@@ -1185,6 +1211,17 @@ window.SCHOOL_INDEX = [
 ];
 window.SCHOOL_TRACKS = ["News & Updates","Fundamentals","Bidding & Budgets","Performance Max","Search & Keywords","Creative & Ad Copy","Measurement & Tracking","Audiences & AI","Case Studies"];
 window.SCHOOL_UPDATES = [
+ {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "type": "added",
+    "slug": "2026-12-26-featured-actions-default-on-banner-opt-out-audit",
+    "title": "Google may be adding a Call or WhatsApp banner on top of your landing page: how to audit \"featured actions\" before it skews your leads",
+    "track": "News & Updates"
+   }
+  ]
+ },
  {
   "date": "2026-12-25",
   "items": [
